@@ -16,16 +16,16 @@ TASKFLOW, Node.js ile Backend Programlama bitirme projesi kapsamında geliştiri
 
 Görevlerde `assignee` bir çalışan kullanıcı adı metnidir (ör. `eda`); `projectId` ise mevcut bir projeye opsiyonel bağlantıdır. Kimlik doğrulama, veritabanı ve kullanıcı arayüzü kapsam dışıdır.
 
-## PDF yönergesindeki zorunlu kapsam
+## Temel işlevler
 
 - Görev ekleme, listeleme, detay görüntüleme, güncelleme ve silme
 - Express routing yapısı
 - Tüm istekleri method, endpoint ve zaman damgasıyla kaydeden logger middleware
 - Görev CRUD uçlarının Postman üzerinden test edilmesi
 
-## Eklenen isteğe bağlı özellikler
+## Diğer özellikler
 
-Durum ve öncelik filtreleri, anahtar kelime arama, kullanıcıya göre görev listeleme, sıralama, sayfalama, validation, raporlama, Project/Employee CRUD'u ve kapsamlı dokümantasyon.
+Durum ve öncelik filtreleri, anahtar kelime arama, kullanıcıya göre görev listeleme, sıralama, sayfalama, veri doğrulama, raporlama, proje ve çalışan yönetimi.
 
 ## Teslim çıktıları
 

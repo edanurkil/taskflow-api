@@ -1,6 +1,6 @@
 # TASKFLOW — Görev ve Proje Yönetim Sistemi API
 
-Node.js ve Express.js ile geliştirilmiş REST API. PDF yönergesindeki zorunlu görev CRUD'u, logger ve Postman tesliminin yanında ZIP kaynağındaki filtreleme, doğrulama, raporlama ve proje/çalışan yönetimi özelliklerini de içerir.
+TaskFlow, ekiplerin görevlerini, projelerini ve çalışanlarını yönetmek için Node.js ve Express.js ile geliştirilmiş bir REST API'dir. Görevleri kullanıcı adlarına atayabilir, projelerle ilişkilendirebilir; durum ve önceliklerine göre takip edebilirsiniz.
 
 ## Gereksinimler
 
