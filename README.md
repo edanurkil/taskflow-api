@@ -78,4 +78,4 @@ Görev durumları `pending`, `in_progress`, `completed`; öncelikler `low`, `med
 - [API Dokümantasyonu](docs/API-Dokumantasyonu.md)
 - [Test Dokümantasyonu](docs/Test-Dokumantasyonu.md)
 - [Kullanım Kılavuzu](docs/Kullanim-Kilavuzu.md)
-- [Postman ekran görüntüsü yönergesi](docs/screenshots/README.md)
+- [Postman ekran görüntüsü yönergesi](screenshots/README.md)
